@@ -12,3 +12,6 @@ Asserts that all elements of a sequence meet a given condition, otherwise throws
 * `IEnumerable<TSource> Assert<TSource>(this IEnumerable<TSource> source, Func<TSource, bool> predicate, Func<TSource, Exception> errorSelector)`
 
 ### Examples
+
+### See also
+* [AssertCount](AssertCount-Operator)
